@@ -1,0 +1,25 @@
+{
+  "name": "claudehooks",
+  "version": "1.0.0",
+  "description": "Custom hooks for Claude Code CLI",
+  "main": "hooks/js/read_hook.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "claude",
+    "hooks",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
